@@ -78,9 +78,9 @@ export default function CheckoutPage() {
               <div className="flex-1">
                 <h3 className="mb-2 font-semibold">Delivery Address</h3>
                 <p className="text-muted-foreground">
-                  123 Main Street, Apartment 4B
+                  8 The Green Ste R, Dover Country
                   <br />
-                  New York, NY 10001
+                  Delaware, D19901
                   <br />
                   United States
                 </p>
